@@ -30,22 +30,22 @@ Ayudo a PyMEs y medianas empresas a eliminar el trabajo manual en planillas Exce
 
 ### Soluciones Empaquetadas (Sprints de 2 Semanas) & Demos Interactivas
 
-| Solución | Problema que resuelve | Entregable Principal | Demo Auditable |
+| Solución | Problema que resuelve | Entregable Principal | Demo / Referencia |
 |---|---|---|---|
 | **Torre de Control Operativa** | Horas semanales perdidas cruzando exportaciones del ERP con múltiples planillas Excel y cifras que no cuadran entre áreas. | Pipeline automatizado + Tablero gerencial único actualizado cada mañana. | [**excel-chaos-to-dashboard-demo**](https://github.com/longaresf/excel-chaos-to-dashboard-demo) |
 | **Radar de Caja y Conciliación** | Ceguera de liquidez real, cruces manuales entre cartolas bancarias, facturación SII y cuentas por cobrar vencidas. | Motor de conciliación automática + Proyección de flujo de caja a 13 semanas y alertas de mora. | [**pyme-cashflow-reconciliation-demo**](https://github.com/longaresf/pyme-cashflow-reconciliation-demo) |
-| **Escudo de Stock y Cumplimiento** | Quiebres de inventario en productos críticos, sobrestock inmovilizado o vencimientos documentales sin alerta previa. | Semáforo de reposición sugerida por SKU + Auditoría automática de anomalías. | [**Calculadora_ROI_Sprint_B2B**](https://github.com/longaresf/Calculadora_ROI_Sprint_B2B) |
+| **Escudo de Stock y Cumplimiento** | Quiebres de inventario en productos críticos, sobrestock inmovilizado o vencimientos documentales sin alerta previa. | Semáforo de reposición sugerida por SKU + Auditoría automática de anomalías. | [**retail-intermittent-forecasting-lab**](https://github.com/longaresf/retail-intermittent-forecasting-lab) |
 
-### Utilidades Abiertas (GitHub Gists — Ecosistema Chile)
+*¿Quieres estimar el ahorro de horas y retorno financiero de un Sprint en tu operación? Solicita una sesión de diagnóstico con nuestra calculadora de ROI en `csc@a2b.cl`.*
+
+### Utilidades Abiertas — [gist.github.com/longaresf](https://gist.github.com/longaresf)
 * **Validador y Normalizador de RUT Chileno (Módulo 11):** Librería en Python puro para estandarizar IDs tributarios y aislar errores en cuarentena.
 * **Conciliador SQL SII vs. ERP vs. Cartola Bancaria:** Consulta analítica compatible con DuckDB y PostgreSQL con tolerancia conservadora y clasificación de excepciones.
 * **Parser de Fechas Mixtas y Moneda CLP en Excel:** Limpieza trazable en `pandas` sin conversión silenciosa de errores a cero.
-* *(Ver todos los snippets públicos en [gist.github.com/longaresf](https://gist.github.com/longaresf)).*
 
 ---
 
 ## Contacto Profesional
 * **Consultoría y Diagnósticos B2B:** `csc@a2b.cl`
-* **Portafolio & Código:** [github.com/longaresf](https://github.com/longaresf)
+* **Portafolio & Código:** [github.com/longaresf](https://github.com/longaresf) · [gist.github.com/longaresf](https://gist.github.com/longaresf)
 * **Ubicación:** Santiago, Chile
-* **LinkedIn:** [linkedin.com/in/longaresf](https://www.linkedin.com/in/longaresf)
